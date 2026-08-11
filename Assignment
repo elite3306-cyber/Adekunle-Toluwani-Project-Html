@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <h3>1. Student Marks Table</h3>
+    <table border="1" bgcolor="lightblue">
+        <tr bgcolor="blue">
+            <th>Roll No</th>
+            <th>Name</th>
+            <th>Math</th>
+            <th>Science</th>
+            <th>English</th>
+            <th>Total</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Aarav</td>
+            <td>85</td>
+            <td>90</td>
+            <td>78</td>
+            <td>253</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Diya</td>
+            <td>92</td>
+            <td>88</td>
+            <td>95</td>
+            <td>275</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Rohan</td>
+            <td>78</td>
+            <td>82</td>
+            <td>80</td>
+            <td>243</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Meera</td>
+            <td>90</td>
+            <td>92</td>
+            <td>88</td>
+            <td>270</td>   
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>Rohan</td>
+            <td>88</td>
+            <td>76</td>
+            <td>85</td>
+            <td>249</td> 
+        </tr>
+    </table>
+
+    <h3>2. Product Price List</h3>
+    <table border="1" bgcolor="lightgreen">
+        <tr bgcolor="green">
+            <th>Product ID</th>
+            <th>Product Name</th>
+            <th>Category</th>
+            <th>Price (?)</th>
+            <th>Stock</th>
+        </tr>
+        <tr>
+            <td>P101</td>
+            <td>Notebook</td>
+            <td>Stationery</td>
+            <td>120</td>
+            <td>50</td>
+        </tr>
+        <tr>
+            <td>P102</td>
+            <td>Pen</td>
+            <td>Stationery</td>
+            <td>10</td>
+            <td>200</td>
+    </tr>
+        <tr>
+            <td>P103</td>
+            <td>Backpack</td>
+            <td>Bag</td>
+            <td>850</td>
+            <td>35</td>
+        </tr>
+        <tr>
+            <td>P104</td>
+            <td>Water Bottle</td>
+            <td>Accessories</td>
+            <td>180</td>
+            <td>60</td>
+        </tr>
+        <tr>
+            <td>P105</td>
+            <td>Lunch Box</td>
+            <td>Accessories</td>
+            <td>250</td>
+            <td>40</td> 
+        </tr>
+    </table>
+
+
+
+
+
+    <h3>3. Employee Details</h3>
+    <table border="1" bgcolor="lightyellow">
+        <tr bgcolor="lightpurple">
+            <th>Emp ID</th>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Designation</th>
+            <th>Salary (?)</th>
+        </tr>
+        <tr>
+            <td>E001</td>
+            <td>Priya Sharma</td>
+            <td>HR</td>
+            <td>Manager</td>
+            <td>60,000</td>
+        </tr>
+        <tr>
+            <td>E002</td>
+            <td>Mohit Verma</td>
+            <td>IT</td>
+            <td>Developer</td>
+            <td>55,000</td>
+        </tr>
+        <tr>
+            <td>E003</td>
+            <td>Anjali Mehta</td>
+            <td>Finance</td>
+            <td>Analyst</td>
+            <td>50,000</td>
+        </tr>
+        <tr>
+            <td>E004</td>
+            <td>Rahul Das</td>
+            <td>Marketing</td>
+            <td>Executive</td>
+            <td>45,000</td>
+        </tr>
+        <tr>
+            <td>E005</td>
+            <td>Simran Kaur</td>
+            <td>IT</td>
+            <td>Manager</td>
+            <td>60,000</td>
+        </tr>
+    </table>
+
+
+    <h3>4. Monthly Expenses</h3>
+    <table border="1" bgcolor="lightyellow">
+        <tr bgcolor="yellow">
+            <th>Month</th>
+            <th>Rent (?)</th>
+            <th>Food (?)</th>
+            <th>Transport (?)</th>
+            <th>Other (?)</th>
+            <th>Total (?)</th>
+        </tr>
+        
+        <tr>
+            <td>Jan</td>
+            <td>12,000</td>
+            <td>6.000</td>
+            <td>2,000</td>
+            <td>3,000</td>
+            <td>23,000</td>
+        </tr>
+        
+        <tr>
+            <td>Feb</td>
+            <td>12,000</td>
+            <td>5,500</td>
+            <td>2,200</td>
+            <td>2,800</td>
+            <td>22,500</td>
+        </tr>
+        
+        <tr>
+            <td>Mar</td>
+            <td>12,000</td>
+            <td>6,200</td>
+            <td>2,100</td>
+            <td>3,100</td>
+            <td>23,400</td>
+        </tr>
+            
+        <tr>
+            <td>Apr</td>
+            <td>12,000</td>
+            <td>5,800</td>
+            <td>2,000</td>
+            <td>2,900</td>
+            <td>22,700</td>
+        </tr>
+        
+        <tr>
+            <td>May</td>
+            <td>12,000</td>
+            <td>6,000</td>
+            <td>2,300</td>
+            <td>3,200</td>
+            <td>23,500</td>
+        </tr>
+    </table>
+
+    <h3>5. Class Timetable</h3>
+    <table border="1" bgcolor="lightblue">
+        <tr bgcolor="skyblue">
+            <th>Time</th>
+            <th>Monday</th>
+            <th>Tuesday</th>
+            <th>Wednesday</th>
+            <th>Thursday</th>
+            <th>Friday</th>
+        </tr>
+        
+        <tr>
+            <td>9:00-10:00</td>
+            <td>Math</td>
+            <td>English</td>
+            <td>Science</td>
+            <td>Math</td>
+            <td>Computer</td>
+        </tr>
+        
+        <tr>
+            <td>10:00-11:00</td>
+            <td>Science</td>
+            <td>Math</td>
+            <td>English</td>
+            <td>History</td>
+            <td>Science</td>
+        </tr>
+        
+        <tr>
+            <td>11:00-11:15</td>
+            <th colspan="5" align="middle">Break</th></th>
+        </tr>
+        
+        <tr>
+            <td>11:15-12:15</td>
+            <td>English</td>
+            <td>Science</td>
+            <td>Maths</td>
+            <td>Computer</td>
+            <td>History</td>
+        </tr>
+        
+        <tr>
+            <td>12:15-1:15</td>
+            <td>History</td>
+            <td>Computer</td>
+            <td>Geography</td>
+            <td>English</td> 
+            <td>Maths</td>
+        </tr>
+    </table>
+
+    <h3>6. Sales Report</h3>
+    <table border="1" bgcolor="skyblue">
+        <tr bgcolor="lightgreen">
+            <th>Salesperson</th>
+            <th>jan (?)</th>
+            <th>Feb (?)</th>
+            <th>Mar (?)</th>
+            <th>Total (?)</th>
+        </tr>
+        <tr>
+            <td>Amit</td>
+            <td>25,000</td>
+            <td>28,000</td>
+            <td>26,000</td>
+            <td>79,000</td>
+        </tr>
+        
+        <tr>
+            <td>Neha</td>
+            <td>30,000</td>
+            <td>32,000</td>
+            <td>29,000</td>
+            <td>91,000</td>
+        </tr>
+        
+        <tr>
+            <td>Vikram</td>
+            <td>22,000</td>
+            <td>24,000</td>
+            <td>23,000</td>
+            <td>69,000</td>
+        </tr>
+        
+        <tr>
+            <td>Pooja</td>
+            <td>28,000</td>
+            <td>30,000</td>
+            <td>27,000</td>
+            <td>85,000</td>
+        </tr>
+        
+        <tr>
+            <td>Saurabh</td>
+            <td>20,000</td>
+            <td>22,000</td>
+            <td>21,000</td>
+            <td>63,000</td>
+        </tr>
+    </table>
+
+
+    <h3>7.Library Book List</h3>
+
+    
+
+    
+
+    
+    
+
+   
+            
+</body>
+</html>
