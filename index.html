@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <Title>Text Practice</Title>
-    <link rel="stylesheet" href="stylee.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <H1>
@@ -585,12 +585,12 @@
             <th>Link</th>
         </tr>
         <tr>
-            <td><img src="IMG/PINTRESS.png" alt="Placeholder"></td>
+            <td><img src="img/PINTRESS.png" width="100" height="100" alt="Placeholder"></td>
             <td>Sample Image</td>
             <td> <a href="https://www.pinterest.com/">View</a></td>
         </tr>
         <tr>
-            <td><img src="IMG/Tiktok.png" alt="Placeholder"></td>
+            <td><img src="img/tiktok.png" width="100" height="100" alt="Placeholder"></td>
             <td>Another Image</td>
             <td><a href="https://www.tiktok.com/">View</a></td>
         </tr>
@@ -607,7 +607,7 @@
     <p> The <code>&lt;img&gt;</code> tag is used to display images. it requires the <code>src</code> attribute (source) and <code>alt</code> attribute (alternative text) </p>
 
     <h4>Example 1: Basic Image</h4>
-    <img src="https://via.placeholder.com/300x200/0066cc/ffffff?text=sample+image" alt="Sample Placeholder Image">
+    <img src="https://www.tiktok.com/" alt="Sample Placeholder Image (Tiktok Logo)" width="200" height="200">
 
     <h3>Image with width and height</h3>
 
@@ -618,7 +618,7 @@
     <img src="https://via.placeholder.com/300x200/ff6b6b/ffffff?text=300x200" alt="300x200Image">
     <br><br>
     <p>Width 100px</p>
-    <img src="https://via.placeholder.com/100x100/ff6b6b/ffffff?text=100x150" alt="100x150Image" width="150>
+    <img src="https://via.placeholder.com/100x100/ff6b6b/ffffff?text=100x150" alt="100x150Image" width="150">
     <br><br>
     <p> Width 100px,Height 150px</p>
     <img src="https://via.placeholder.com/100x150/ff6b6b/ffffff?text=100x150" alt="100x150Image" width="100" height="150">
@@ -694,8 +694,38 @@
     <p>Usinf the <code>Style</code> attrbute to a background image to a div</p>
     <div style="background-image: url('https://via.placeholder.com/300x200/ff6b6b/ffffff?text=Background+image'); background-size: cover; background-position: center;">
     
-        <p style="color: white; text-align: center; padding-top: 80px;">Text over background</p>
+        <p style="color: white; text-align: center; padding-top: 80px;">Text over background image
+            <p><strong>This div has a background image</strong></p>
+            <p>You can put text over it </p>
 
+            <hr>
+
+        <!-- VIDEOS SECTION -->
+
+        <h2 id="Videos">Videos</h2>
+
+        <h3>Basic Video Tag</h3>
+        <p>The <code>&lt;Video&gt;</code>tag is used to embeded video files. 
+            Use <code>Control</code>attribute to show play/pause buttons</p>
+
+            <h4>Example 1: Basic Video with control</h4>
+            <video controls width="400">
+                <source src="http://wwww.w3school.com/html/mov_bbb.mp4" type="video/mp4">
+                <source src="http://wwww.w3school.com/html/mov_bbb.ogg" type="video/ogg">
+                Your browser does not support the video tag
+            </video>
+
+        <h3>Video with different attribute</h3>
+        <h4>Example 2: Autoplay (Muted)</h4>
+        <Video controls autoplay muted width="400">
+            <source src="http://wwww.w3school.com/html/mov_bbb.mp4" type="video/mp4">
+            Your browser does not support the video tag
+        </Video>
+        <p><em>Note: Autoplay often require the muted attribue to work in modern browsers</em></p>
+
+        <h4>Example 3: Looping Video</h4>
+        <Video control loop width="400"></Video>
+        <source src=""
 
 
 
